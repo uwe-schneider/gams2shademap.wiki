@@ -28,7 +28,7 @@ A free software interface from GAMS to Shademap developed by Uwe A. Schneider. O
 
 3) Create a ".\gislib" subdirectory of GAMS system
 
-4) For each map, place three files in the ".\gislib" subdirectory of GAMS system. You can create these files on your own (see description below) or download the available maps from below:
+4) For each map, place three files in the ".\gislib" subdirectory of GAMS system. You can create these files on your own (see description below) or download them for available maps from below:
 
 ([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
 
