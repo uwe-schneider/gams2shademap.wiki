@@ -159,17 +159,7 @@ If you create a map using the procedure below, a set called <map ID>_sm will be 
 `$setglobal sm_ScaleBounds "0 50"`
 
 
-Available Color Choices for
-Variable name 	Default color 	RGB value
-sm_LowColor 	yellow 	180 255 255
-sm_MidColor 	orange	225 225 90
-sm_HighColor 	red 	255 100 100
-sm_BackgroundColor 	some blue 	0 128 192
-sm_RegLineColor  	black 	0 0 0
-   
-
- 
-## Loops
+## Syntax for Loops
 
 You can loop over shademap statements.
 
