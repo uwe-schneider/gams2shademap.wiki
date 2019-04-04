@@ -2,11 +2,7 @@ Welcome to the gams2shademap wiki!
 
 # GAMS to Shademap
 
-A free software interface from GAMS to Shademap
-
-Uwe A. Schneider
-
-last update: April 4, 2019
+A free software interface from GAMS to Shademap developed by Uwe A. Schneider. Other GAMS interfaces can be found [here](https://www.fnu.uni-hamburg.de/outreach/tools.html). 
 
 * [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)
 * [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)
@@ -17,12 +13,6 @@ last update: April 4, 2019
 * [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps) 
 * [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement)
 
-([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
- 
-Other GAMS interfaces  from/to:  ShadeMap   Gnuplot   Stata    Powerpoint    Html    Awk
-
- 
-
 ## Description
 
 "ShadeMap is a tool, developed by Mark Horridge, for shading or colouring regions of simple maps according to each region's score" ([ShadeMap webpage](https://www.copsmodels.com/shademap.htm)). The GAMS to ShadeMap interface passes regional scores from GAMS programs to ShadeMap. The interface is developed for a Windows Operating System.  
@@ -32,9 +22,9 @@ Other GAMS interfaces  from/to:  ShadeMap   Gnuplot   Stata    Powerpoint    Htm
 
 ## Installation
 
-1) Download Shademap from [here](https://www.copsmodels.com/shademap.htm). Extract files for Shademap program ("shademap.exe","shademap.chm") to your GAMS system directory. 
+1) Download Shademap program from [Mark Horridge's webpage](https://www.copsmodels.com/shademap.htm). Extract files for Shademap program ("shademap.exe","shademap.chm") to your GAMS system directory. 
 
-2) Place shademap.gms  in ".\inclib" subdirectory of GAMS system
+2) Download [shademap.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/shademap.gms) and place in ".\inclib" subdirectory of GAMS system
 
 3) Create a ".\gislib" subdirectory of GAMS system
 
