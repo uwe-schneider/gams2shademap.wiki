@@ -8,25 +8,19 @@ Uwe A. Schneider
 
 last update: April 4, 2019
 
-[Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)
+*[Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)
+*[Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)
+*[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)
+*[Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)
+*[Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)
+*[Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)
+*[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps) 
+*[Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement)
 
-[Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)
-
-[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)
-
-[Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)
-
-[Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)s
-
-[Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)
-
-[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps) 
-
-[Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement)
-
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
  
-
-
 Other GAMS interfaces  from/to:  ShadeMap   Gnuplot   Stata    Powerpoint    Html    Awk
 
  
@@ -34,6 +28,10 @@ Other GAMS interfaces  from/to:  ShadeMap   Gnuplot   Stata    Powerpoint    Htm
 ## Description
 
 "ShadeMap is a tool, developed by Mark Horridge, for shading or colouring regions of simple maps according to each region's score" (Shademap Webpage). The GAMS to ShadeMap interface passes regional scores from GAMS programs to ShadeMap. The interface is developed for a Windows Operating System.  
+
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
 
 
 ## Installation
@@ -45,6 +43,10 @@ Other GAMS interfaces  from/to:  ShadeMap   Gnuplot   Stata    Powerpoint    Htm
 3) Create a ".\gislib" subdirectory of GAMS system
 
 4) For each map, place three files in the ".\gislib" subdirectory of GAMS system. You can create these files on your own (see description below) or download the available maps from below:
+
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
 
 ### Map ID
 
@@ -67,6 +69,10 @@ USFASOM_10region
 USCounties
 
 North_America
+
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
  
 
 ## Syntax and Use
@@ -96,6 +102,10 @@ format options - see below
 `map ID` must be the filename (without the extension) of the *.mif, *.mid files, which reside in the .\gislib subdirectory of GAMS system.  `yoursetname` can be more or less any name but the elements of this set must be identical with the elements of the second index in the set `<map ID>_map(<map ID>_r,*)` in the file <map ID>_sm.gms in the .\gislib subdirectory of GAMS system. 
 
 If you create a map using the procedure below, a set called <map ID>_sm will be created in a file called <map ID>_set.gms which you could use. 
+
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
 
  
 ## Format Options 
@@ -160,6 +170,10 @@ If you create a map using the procedure below, a set called <map ID>_sm will be 
 
 `$setglobal sm_ScaleBounds "0 50"`
 
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
+
 
 ## Syntax for Loops
 
@@ -181,7 +195,6 @@ Inside the loop, as before place
 
 `$libinclude shademap <map ID> <Parameter>`
 
- 
 
 for example:
 
@@ -201,6 +214,10 @@ for example:
 
 `);`
 
+
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
  
 
 ## Map Examples
@@ -222,6 +239,10 @@ US Counties
 The 10 US FASOM Regions
 
 The 11 GGI-FASOM Regions
+
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
 
 
 ## Map creation for GIS maps   
@@ -251,6 +272,10 @@ The following steps describe how to create new maps using ArcView 3.x or Mapinfo
 
 10) Run 4_map_<map ID>.gms files to check whether it works
 
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
+
  
 ## Map enhancement
 
@@ -268,6 +293,9 @@ Syntax: takes 2 filenames (WITHOUT extensions) and a number as parameters:
 
 `tol` (optional) = remove polygons area < tol. The largest polygon in a region is never removed. 	
 
+([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)   [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)   
+[Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)   [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)   [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)   [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)   
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)   [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
  
 
 
