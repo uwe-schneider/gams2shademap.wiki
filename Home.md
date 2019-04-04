@@ -14,13 +14,15 @@ last update: April 4, 2019
 
 [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)
 
-Format Options
+[Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)
 
-Syntax for Loops
+[Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)s
 
-Map Examples
+[Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)
 
-Map creation and enhancement
+[Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps) 
+
+[Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement)
 
  
 
