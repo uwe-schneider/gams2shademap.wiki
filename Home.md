@@ -32,7 +32,7 @@ A free software interface from GAMS to Shademap developed by Uwe A. Schneider. O
 
 ([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
 
-#### Map ID
+###### Map ID
 
 Europe
 
