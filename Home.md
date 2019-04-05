@@ -254,7 +254,7 @@ Download [Continents.zip](https://raw.githubusercontent.com/uwe-schneider/gams2s
 
 ### Europe NUTS2
 
-Download [nuts2.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/nuts2.zip), [nuts2_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/nuts2_set.gms)
+Download [nuts2.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/NUTS2.zip), [nuts2_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/nuts2_set.gms)
 
 `$include Nuts2_set.gms`
 
