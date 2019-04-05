@@ -195,26 +195,242 @@ for example:
 
 ## Map Examples
 
-The following examples are 
+The following maps are produced by i) extracting the map files to the .\gislib subdirectory of your GAMS directory, ii) copying the program code into GAMS IDE, iii) saving the map as *.emf file. The image on this web page is a *.svg file, which was obtained from the *.emf file with Adobe Illustrator. 
 
 World Countries
 
-Continents
+`$include WorldCountries_set.gms`
+
+`Parameter v(WorldCountries_sm) Shade Values for the Map of WorldCountries;`
+
+`v(WorldCountries_sm) = uniform(0.5,1);`
+
+`$setglobal sm_LowColor blue`
+
+`$setglobal sm_MidColor green`
+
+`$setglobal sm_HighColor yellow`
+
+`$setglobal sm_ShowLegend true`
+
+`$setglobal sm_BackgroundColor white`
+
+`$setglobal sm_RegLineColor yellow`
+
+`$setglobal sm_AutoScale false`
+
+`$setglobal sm_ScaleBounds "0.5 1"`
+
+`$setglobal sm_LegendPos "7 57"`
+
+`$setglobal sm_FontSize 10`
+
+`$libinclude shademap WorldCountries v`
+
+![WorldCountries](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/WorldCountries.svg)
+
+
+### Continents
+
+Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/Continents_set.gms).gms, [shademap_options.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/shademap_options.gms)
+
+`$include Continents_set.gms`
+
+`$include shademap_options.gms`
+
+`Parameter v(Continents_sm) Shade Values for the Map of Continents;`
+
+`v(Continents_sm) = uniform(0.5,1);`
+
+`$setglobal sm_LowColor   green`
+
+`$setglobal sm_MidColor   gold`
+
+`$setglobal sm_HighColor  brown`
+
+`$setglobal sm_BackgroundColor white`
+
+`$setglobal sm_LegendPos "3 58"`
+
+`$setglobal sm_FontSize 10`
+
+`$libinclude shademap Continents v`
+
 ![Continents](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/Continents.svg)
 
-Europe NUTS2
 
-Europe
+### Europe NUTS2
 
-The Contiguous US States
+`$include Nuts2_set.gms`
 
-All US States
+`Parameter v(Nuts2_sm) Shade Values for the Map of Nuts2;`
 
-US Counties
+`v(Nuts2_sm) = uniform(0.5,1);`
 
-The 10 US FASOM Regions
+`$libinclude shademap Nuts2 v`
 
-The 11 GGI-FASOM Regions
+![NUTS2](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/Nuts2.svg)
+
+
+### Europe
+
+`$include Europe_set.gms`
+
+`$include shademap_options.gms`
+
+`Parameter v(Europe_sm) Shade Values for the Map of Europe;`
+
+`v(Europe_sm) = uniform(0.5,1);`
+
+`$setglobal sm_LowColor   green`
+
+`$setglobal sm_MidColor   gold`
+
+`$setglobal sm_HighColor  brown`
+
+`$setglobal sm_BackgroundColor white`
+
+`$setglobal sm_LegendPos "15 2"`
+
+`$setglobal sm_FontSize 8`
+
+`$libinclude shademap Europe v`
+
+![Europw](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/Europe.svg)
+
+
+### The Contiguous US States
+
+`$include USA_States_48_set.gms`
+
+`$include shademap_options.gms`
+
+`Parameter v(USA_States_48_sm) Shade Values for the Map of USA_States_48;`
+
+`v(USA_States_48_sm) = uniform(0.5,1);`
+
+`$setglobal sm_LegendPos "80 68"`
+
+`$setglobal sm_FontSize 8`
+
+`$libinclude shademap USA_States_48 v`
+
+![USA_States_48](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/USA_States_48.svg)
+
+
+
+### All US States
+
+`$include USA_States_set.gms`
+
+`$include shademap_options.gms`
+
+`Parameter v(USA_States_sm) Shade Values for the Map of USA_States;`
+
+`v(USA_States_sm) = uniform(0.5,1);`
+
+`$setglobal sm_LegendPos "15 60"`
+
+`$setglobal sm_FontSize 10`
+
+`$libinclude shademap USA_States v`
+
+![USA_States](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/USA_States.svg)
+
+### US Counties
+
+`$include USCounties_set.gms`
+
+`$include shademap_options.gms`
+
+`Parameter v(USCounties_sm) Shade Values for the Map of USCounties;`
+
+`v(USCounties_sm) = uniform(0.5,1);`
+
+`$setglobal sm_LowColor  lightseagreen`
+
+`$setglobal sm_MidColor  limegreen`
+
+`$setglobal sm_HighColor mediumorchid`
+
+`$setglobal sm_ShowLegend true`
+
+`$setglobal sm_BackgroundColor white`
+
+`$setglobal sm_RegLineColor white`
+
+`$setglobal sm_AutoScale false`
+
+`$setglobal sm_ScaleBounds "0.5 1"`
+
+`$setglobal sm_LegendPos "10 50"`
+
+`$setglobal sm_FontSize 10`
+
+`$libinclude shademap USCounties v`
+
+![USCounties.svg](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/USCounties.svg)
+
+
+### 10 US FASOM Regions
+
+`$include USFASOM_10region_set.gms`
+
+`$include shademap_options.gms`
+
+`Parameter v(USFASOM_10region_sm) Shade Values for the Map of USFASOM_10region;`
+
+`v(USFASOM_10region_sm) = uniform(0.5,1);`
+
+`$setglobal sm_LowColor   green`
+
+`$setglobal sm_MidColor   gold `
+
+`$setglobal sm_HighColor  brown`
+
+`$setglobal sm_BackgroundColor white`
+
+`$setglobal sm_LegendPos "80 68"`
+
+`$setglobal sm_FontSize 8`
+
+`$libinclude shademap USFASOM_10region v`
+
+![USFASOM_10region](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/USFASOM_10region.svg)
+
+
+### 11 GGI-FASOM Regions
+
+Download ggifasom_set.gms, shademap_options.gms
+
+`$include ggifasom_set.gms`
+
+`$include shademap_options.gms`
+
+`Parameter v(ggifasom_sm) Shade Values for the Map of ggifasom;`
+
+`v(ggifasom_sm) = uniform(0.5,1);`
+
+`$setglobal sm_LowColor blue`
+
+`$setglobal sm_MidColor green`
+
+`$setglobal sm_HighColor yellow`
+
+`$setglobal sm_ShowLegend true`
+
+`$setglobal sm_BackgroundColor white`
+
+`$setglobal sm_RegLineColor white`
+
+`$setglobal sm_LegendPos "4 57"`
+
+`$setglobal sm_FontSize 10`
+
+`$libinclude shademap ggifasom v`
+
+![GGIFasom](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/ggifasom.svg)
+
 
 ([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
 
