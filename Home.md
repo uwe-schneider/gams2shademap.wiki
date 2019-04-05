@@ -454,7 +454,7 @@ The following steps describe how to create new maps using ArcView 3.x or Mapinfo
 
 4) Place <yourmapname>_mif.gis and <yourmapname>_mid.gis into a GIS subdirectory of your new directory
 
-5) Extract these files in the new directory and open a GAMS project in your new directory. The following files should be in this directory:
+5) Extract [these files](https://github.com/uwe-schneider/gams2shademap/blob/master/process_map.zip?raw=true) in the new directory and open a GAMS project in your new directory. The following files should be in this directory:
 
 6) Open file 1_prepare.gms
 
