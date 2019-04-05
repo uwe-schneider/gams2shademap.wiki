@@ -38,8 +38,6 @@ Europe
 
 NUTS2
 
-![https://github.com/uwe-schneider/gams2shademap/blob/master/maps/Nuts2.EMF](Nuts2)
-
 WorldCountries
 
 Continents
@@ -200,6 +198,9 @@ for example:
 The following examples are 
 
 World Countries
+
+Continents
+![Continents](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/Continents.svg)
 
 Europe NUTS2
 
