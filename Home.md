@@ -225,7 +225,7 @@ Download [WorldCountries.zip](https://raw.githubusercontent.com/uwe-schneider/ga
 
 ### Continents
 
-Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/Continents_set.gms).gms, [shademap_options.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/shademap_options.gms)
+Download [Continents.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/Continents.zip), [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/Continents_set.gms), [shademap_options.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/shademap_options.gms)
 
 `$include Continents_set.gms`
 
@@ -254,6 +254,8 @@ Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/ga
 
 ### Europe NUTS2
 
+Download [nuts2.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/nuts2.zip), [nuts2_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/nuts2_set.gms)
+
 `$include Nuts2_set.gms`
 
 `Parameter v(Nuts2_sm) Shade Values for the Map of Nuts2;`
@@ -266,6 +268,8 @@ Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/ga
 
 
 ### Europe
+
+Download [Europe.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/Europe.zip), [Europe_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/Europe_set.gms)
 
 `$include Europe_set.gms`
 
@@ -289,10 +293,12 @@ Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/ga
 
 `$libinclude shademap Europe v`
 
-![Europw](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/Europe.svg)
+![Europe](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/Europe.svg)
 
 
 ### The Contiguous US States
+
+Download [USA_States_48.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/USA_States_48.zip), [USA_States_48_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/USA_States_48_set.gms)
 
 `$include USA_States_48_set.gms`
 
@@ -314,6 +320,9 @@ Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/ga
 
 ### All US States
 
+Download [USA_States.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/USA_States.zip), [USA_States_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/USA_States_set.gms)
+
+
 `$include USA_States_set.gms`
 
 `$include shademap_options.gms`
@@ -331,6 +340,8 @@ Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/ga
 ![USA_States](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/USA_States.svg)
 
 ### US Counties
+
+Download [USCounties.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/USCounties.zip), [USCounties_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/USCounties_set.gms)
 
 `$include USCounties_set.gms`
 
@@ -367,6 +378,8 @@ Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/ga
 
 ### 10 US FASOM Regions
 
+Download [USFASOM_10region.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/USFASOM_10region.zip), [USFASOM_10region_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/USFASOM_10region_set.gms)
+
 `$include USFASOM_10region_set.gms`
 
 `$include shademap_options.gms`
@@ -394,7 +407,8 @@ Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/ga
 
 ### GGIFASOM Regions
 
-Download ggifasom_set.gms, shademap_options.gms
+Download [ggifasom.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/ggifasom.zip), [ggifasom_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/ggifasom_set.gms)
+
 
 `$include ggifasom_set.gms`
 
