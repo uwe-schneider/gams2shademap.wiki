@@ -32,25 +32,16 @@ A free software interface from GAMS to Shademap developed by Uwe A. Schneider. O
 
 ([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
 
-###### Map ID
-
-Europe
-
-NUTS2
-
-WorldCountries
-
-Continents
-
-USA_States
-
-USA_States_48
-
-USFASOM_10region
-
-USCounties
-
-North_America
+** Map ID
+* [Worldcountries](https://github.com/uwe-schneider/gams2shademap/wiki#world-countries)
+* [Continents](https://github.com/uwe-schneider/gams2shademap/wiki#continents)
+* [Europe](https://github.com/uwe-schneider/gams2shademap/wiki#europe)
+* [Europe NUTS2](https://github.com/uwe-schneider/gams2shademap/wiki#europe-nuts2)
+* [USA_States](https://github.com/uwe-schneider/gams2shademap/wiki#all-us-states)
+* [USA_States_48](https://github.com/uwe-schneider/gams2shademap/wiki#the-contiguous-us-states)
+* [USFASOM_10region](https://github.com/uwe-schneider/gams2shademap/wiki#10-us-fasom-regions)
+* [USCounties](https://github.com/uwe-schneider/gams2shademap/wiki#us-counties)
+* [GGIFasom](https://github.com/uwe-schneider/gams2shademap/wiki#11-ggi-fasom-regions)
 
 ([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
  
@@ -399,7 +390,7 @@ Download [Continents_set.gms](https://raw.githubusercontent.com/uwe-schneider/ga
 ![USFASOM_10region](https://github.com/uwe-schneider/gams2shademap/blob/master/maps/USFASOM_10region.svg)
 
 
-### 11 GGI-FASOM Regions
+### GGIFASOM Regions
 
 Download ggifasom_set.gms, shademap_options.gms
 
