@@ -190,7 +190,7 @@ The following maps are produced by i) extracting the map files to the .\gislib s
 
 ### World Countries
 
-Download [WorldCountries.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/blob/master/maps/WorldCountries.zip), [WorldCountries_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/blob/master/maps/WorldCountries_set.gms)
+Download [WorldCountries.zip](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/WorldCountries.zip), [WorldCountries_set.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/maps/WorldCountries_set.gms)
 
 `$include WorldCountries_set.gms`
 
