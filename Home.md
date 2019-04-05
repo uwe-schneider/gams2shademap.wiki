@@ -38,7 +38,7 @@ Europe
 
 NUTS2
 
-NUTS2_All
+![https://github.com/uwe-schneider/gams2shademap/blob/master/maps/Nuts2.EMF](Nuts2)
 
 WorldCountries
 
