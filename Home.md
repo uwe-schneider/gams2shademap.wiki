@@ -13,6 +13,15 @@ A free software interface from GAMS to Shademap developed by Uwe A. Schneider. O
 * [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps) 
 * [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement)
 
+***
+
+Other GAMS interfaces
+
+| [GAMS2Gnuplot](https://github.com/uwe-schneider/gnuplotxyz/wiki#gnuplotxyzgms) | [GAMS2Shademap](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  | [GAMS2Powerpoint](https://github.com/uwe-schneider/gams2powerpoint/wiki#gams-to-gnuplotshademap-to-powerpoint)  | [GAMS2GAMS](https://github.com/uwe-schneider/gams2gams/wiki#a-gams-utility-to-write-gams-data-to-external-files)  | [GAMS Memory](https://github.com/uwe-schneider/gamsmemory/wiki#gams-memory-analysis-tool) |
+|:-:|---|---|---|---|
+
+***
+
 ## Description
 
 "ShadeMap is a tool, developed by Mark Horridge, for shading or colouring regions of simple maps according to each region's score" ([ShadeMap webpage](https://www.copsmodels.com/shademap.htm)). The GAMS to ShadeMap interface passes regional scores from GAMS programs to ShadeMap. The interface is developed for a Windows Operating System.  
