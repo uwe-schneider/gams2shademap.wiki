@@ -456,26 +456,39 @@ The following steps describe how to create new maps. With a special data exporti
 
 1) Convert Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/) **Update May 2019:** Geoconverter now only produces TAB files. To produce MIF/MID files an additional conversion from TAB to MIF/MID is needed. An open source tool is [here](http://www.maptools.org/mitab/index.phtml?page=docs.html)
 
+
 2) Create a new directory of your choice 
 
-3) Change the name of the <yourmapname>.mif file into <yourmapname>_mif.gis
-   Change the name of the <yourmapname>.mid file into <yourmapname>_mid.gis
 
-4) Place <yourmapname>_mif.gis and <yourmapname>_mid.gis into a GIS subdirectory of your new directory
+3) Change the name of the `<yourmapname>.mif` file into `<yourmapname>_mif.gis`
+
+   Change the name of the `<yourmapname>.mid` file into `<yourmapname>_mid.gis`
+
+
+4) Place `<yourmapname>_mif.gis` and `<yourmapname>_mid.gis` into a GIS subdirectory of your new directory
+
 
 5) Extract [these files](https://github.com/uwe-schneider/gams2shademap/blob/master/process_map.zip?raw=true) in the new directory and open a GAMS project in your new directory. The following files should be in this directory:
 
-6) Open file 1_prepare.gms
 
-7) Place <yourmapname> as additional set element in the set mapname.
+6) Open file `1_prepare.gms`
+
+
+7) Place `<yourmapname>` as additional set element in the set mapname.
+
 
 8) Select from the set mapname all maps (each element identifies a map) you want to prepare
 
-8) Run 1_prepare.gms (This will create 2_runawk.gms and 3_putfiles.gms )
 
-9) Open 2_runawk.gms and 3_putfiles.gms and execute sequentially  (3_putfiles.gms will produce one or more maps called 4_map_<map ID>.gms)
+8) Run `1_prepare.gms` (This will create `2_runawk.gms` and `3_putfiles.gms`)
 
-10) Run 4_map_<map ID>.gms files to check whether it works
+
+9) Open `2_runawk.gms` and `3_putfiles.gms` and execute sequentially
+
+ (`3_putfiles.gms` will produce one or more maps called `4_map_<map ID>.gms`)
+
+
+10) `Run 4_map_<map ID>.gms` files to check whether it works
 
 ([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
  
