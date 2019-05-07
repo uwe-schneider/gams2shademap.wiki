@@ -454,7 +454,7 @@ Download [ggifasom.zip](https://raw.githubusercontent.com/uwe-schneider/gams2sha
 
 The following steps describe how to create new maps using ArcView 3.x or Mapinfo. With a special data exporting script (for download below), one can create two files for each map using Arcview. These files, however, must be further processed in order to match the required format for shademap. I have written small awk scripts for use with GAMS that do the job. These awk scripts will be used if you follow the steps below.
 
-1) Convert ArcGIS Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/)
+1) Convert ArcGIS Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/) Update May 2019: Geoconverter now only produces TAB files. To produce MIF/MID files an additional conversion from TAB to MIF/MID is needed. An open source tool is [here](http://www.maptools.org/mitab/index.phtml?page=docs.html)
 
 2) Create a new directory of your choice 
 
