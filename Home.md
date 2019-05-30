@@ -468,7 +468,7 @@ The following steps describe how to create new maps. With a special data exporti
 
 6) Place `<yourmapname>` as set element in the set mapname. Remove all unwanted maps from set.
 
-7) If you leave some of the existing map elements (e.g. gadm36_ESP_0, gadm36_ESP_1, gadm36_ESP_2, gadm36_ESP_3, gadm36_ESP_4, worldcountries) you must copy the mif/mid files for these maps from this [compressed folder](https://github.com/uwe-schneider/gams2shademap/blob/master/GIS.7z) 
+7) If you leave some of the existing map elements (e.g. gadm36_ESP_0, gadm36_ESP_1, gadm36_ESP_2, gadm36_ESP_3, gadm36_ESP_4, worldcountries) you must copy the mif/mid files for these maps from this [compressed folder](https://github.com/uwe-schneider/gams2shademap/raw/master/GIS.7z) 
 
 8) Run [make_GAMSshademaps.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/make_GAMSshademaps.gms)
 
