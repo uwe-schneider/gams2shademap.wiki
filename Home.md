@@ -454,9 +454,9 @@ Download [ggifasom.zip](https://raw.githubusercontent.com/uwe-schneider/gams2sha
 
 The following steps describe how to create new maps. With a special data exporting script (for download below), one can create two files for each map using Arcview. These files, however, must be further processed in order to match the required format for shademap. I have written small awk scripts for use with GAMS that do the job. These awk scripts will be used if you follow the steps below.
 
-0) Get Map Data. Useful sites: [https://gadm.org/](https://gadm.org/)
+0) Get map data as shape files and include them in a single zip file. Useful sites: [https://gadm.org/](https://gadm.org/)
 
-1) Convert Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/) 
+1) Convert Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/). Select the zip file containing the shape files of the map you want to use in GAMS and choose as export format MapInfo File (MIF). Once the conversion succeeded download the results. Geoconverter produced a zip file which contains the MIF and MID file.    
 
 ![Geoconverter](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/geoconverter.png)
 
@@ -474,7 +474,7 @@ The following steps describe how to create new maps. With a special data exporti
 
 7) If you leave some of the existing map elements (e.g. gadm36_ESP_0, gadm36_ESP_1, gadm36_ESP_2, gadm36_ESP_3, gadm36_ESP_4, worldcountries) you must copy the mif/mid files for these maps from this [compressed folder](https://github.com/uwe-schneider/gams2shademap/raw/master/GIS.7z) 
 
-8) Run [make_GAMSshademaps.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/make_GAMSshademaps.gms)
+8) Run [make_GAMSshademaps.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/make_GAMSshademaps.gms). This program goes through the columns of the MID file and selects the first column with unique region names. If all works well, the map will appear on your screen.
 
 ([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
  
