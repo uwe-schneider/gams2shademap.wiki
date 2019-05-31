@@ -458,7 +458,7 @@ The following steps describe how to create new maps. With a special data exporti
 
 1) Convert Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/) 
 
-![https://github.com/uwe-schneider/gamstool-screenshots/blob/master/geoconverter.png](Geoconverter)
+![Geoconverter](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/geoconverter.png)
 
 2) Create a new directory of your choice 
 
