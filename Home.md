@@ -452,29 +452,32 @@ Download [ggifasom.zip](https://raw.githubusercontent.com/uwe-schneider/gams2sha
 
 ## Map creation for GIS maps   
 
-The following steps describe how to create new maps. With a special data exporting script (for download below), one can create two files for each map using Arcview. These files, however, must be further processed in order to match the required format for shademap. I have written small awk scripts for use with GAMS that do the job. These awk scripts will be used if you follow the steps below.
+The following steps describe how to create new maps. 
 
-0) Get map data as shape files and include them in a single zip file. Useful sites: [https://gadm.org/](https://gadm.org/)
+1) Get map data as shape files. Shapefiles can be obtained from GIS software applications or downloaded from the internet. Useful sites: [https://gadm.org/](https://gadm.org/)
 
-1) Convert Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/). Select the zip file containing the shape files of the map you want to use in GAMS and choose as export format MapInfo File (MIF). Once the conversion succeeded download the results. Geoconverter produced a zip file which contains the MIF and MID file.    
+2) Place shape files in a single zip file and save it. 
+
+3) Convert Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/). Choose the option "Vector File to ...", attach the zip file from step 2 and choose as export format MapInfo File (MIF). Once the conversion succeeded download the results. Geoconverter produces a zip file which contains a MIF and a MID file.    
 
 ![Geoconverter](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/geoconverter.png)
 
-2) Create a new directory of your choice 
+4) Create a new directory of your choice and open a new GAMS project in it 
 
-3) Change the name of the `<yourmapname>.mif` file into `<yourmapname>_mif.gis`
+5) Rename the MIF file into `<yourmapname>_mif.gis`
 
-   Change the name of the `<yourmapname>.mid` file into `<yourmapname>_mid.gis`
+   Rename the MID file into `<yourmapname>_mid.gis`
 
-4) Place `<yourmapname>_mif.gis` and `<yourmapname>_mid.gis` into a GIS subdirectory of your new directory
+6) Create a subdirectory "gis" in your new directory (from step 4) and move or copy the two files `<yourmapname>_mif.gis` and `<yourmapname>_mid.gis` inside 
 
-5) Save [make_GAMSshademaps.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/make_GAMSshademaps.gms) to the new directory and open a GAMS project in your new directory. 
+7) Save [make_GAMSshademaps.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/make_GAMSshademaps.gms) to the new directory and open a GAMS project in your new directory. 
 
-6) Place `<yourmapname>` as set element in the set mapname. Remove all unwanted maps from set.
+8) Place `<yourmapname>` as set element in the set mapname. Remove all unwanted maps from set mapname.
 
-7) If you leave some of the existing map elements (e.g. gadm36_ESP_0, gadm36_ESP_1, gadm36_ESP_2, gadm36_ESP_3, gadm36_ESP_4, worldcountries) you must copy the mif/mid files for these maps from this [compressed folder](https://github.com/uwe-schneider/gams2shademap/raw/master/GIS.7z) 
+9) If you left some of the existing map elements (e.g. gadm36_ESP_0, gadm36_ESP_1, gadm36_ESP_2, gadm36_ESP_3, gadm36_ESP_4, worldcountries) you must copy the corresponding mif/mid files for these maps from this [compressed folder](https://github.com/uwe-schneider/gams2shademap/raw/master/GIS.7z) 
 
-8) Run [make_GAMSshademaps.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/make_GAMSshademaps.gms). This program goes through the columns of the MID file and selects the first column with unique region names. If all works well, the map will appear on your screen.
+10) Run [make_GAMSshademaps.gms](https://raw.githubusercontent.com/uwe-schneider/gams2shademap/master/make_GAMSshademaps.gms). This program goes through the columns of the MID file and selects the first column with unique region names. It also changes the larger MIF file into the necessary format for shademap. If all works well, the map will appear on your screen.
+
 
 ([Home](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)    [Description](https://github.com/uwe-schneider/gams2shademap/wiki#description)    [Installation](https://github.com/uwe-schneider/gams2shademap/wiki#installation)    [Syntax and Use](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-and-use)    [Format Options](https://github.com/uwe-schneider/gams2shademap/wiki#format-options)    [Syntax for Loops](https://github.com/uwe-schneider/gams2shademap/wiki#syntax-for-loops)    [Map Examples](https://github.com/uwe-schneider/gams2shademap/wiki#map-examples)    [Map Creation](https://github.com/uwe-schneider/gams2shademap/wiki#map-creation-for-gis-maps)    [Map Enhancement](https://github.com/uwe-schneider/gams2shademap/wiki#map-enhancement))
  
