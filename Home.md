@@ -454,6 +454,8 @@ Download [ggifasom.zip](https://raw.githubusercontent.com/uwe-schneider/gams2sha
 
 The following steps describe how to create new maps. With a special data exporting script (for download below), one can create two files for each map using Arcview. These files, however, must be further processed in order to match the required format for shademap. I have written small awk scripts for use with GAMS that do the job. These awk scripts will be used if you follow the steps below.
 
+0) Get Map Data. Useful sites: [https://gadm.org/](https://gadm.org/)
+
 1) Convert Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/) 
 
 2) Create a new directory of your choice 
