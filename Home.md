@@ -454,7 +454,7 @@ Download [ggifasom.zip](https://raw.githubusercontent.com/uwe-schneider/gams2sha
 
 The following steps describe how to create new maps. 
 
-1) Get map data as shape files. Shapefiles can be obtained from GIS software applications or downloaded from the internet. Useful sites: [https://gadm.org/](https://gadm.org/), [Natural Earth Data](http://www.naturalearthdata.com/downloads/), [ESRI Open Data](https://hub.arcgis.com/pages/open-data), [USGS Earth Explorer](https://earthexplorer.usgs.gov/), [Socioeconomic Data and Applications Center](https://sedac.ciesin.columbia.edu/), [Open Topography](https://opentopography.org/), [UNEP Environmental Data Explorer](http://geodata.grid.unep.ch/), [Terra Populus](https://terra.ipums.org/)
+1) Get map data as shape files. Shapefiles can be obtained from GIS software applications or downloaded from the internet. Useful sites: [Administrative Areas of All Countries](https://gadm.org/), [Natural Earth Data](http://www.naturalearthdata.com/downloads/), [ESRI Open Data](https://hub.arcgis.com/pages/open-data), [USGS Earth Explorer](https://earthexplorer.usgs.gov/), [Socioeconomic Data and Applications Center](https://sedac.ciesin.columbia.edu/), [Open Topography](https://opentopography.org/), [UNEP Environmental Data Explorer](http://geodata.grid.unep.ch/), [Terra Populus](https://terra.ipums.org/)
 
 2) Place shape files in a single zip file and save it. 
 
