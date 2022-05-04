@@ -458,7 +458,7 @@ The following steps describe how to create new maps.
 
 2) Place shape files in a single zip file and save it. 
 
-3) Convert Shape files to MIF/MID format using [Geoconverter](http://geoconverter.hsr.ch/). Choose the option "Vector File to ...", attach the zip file from step 2 and choose as export format MapInfo File (MIF). Once the conversion succeeded download the results. Geoconverter produces a zip file which contains a MIF and a MID file.    
+3) Convert Shape files to MIF/MID format using [Geoconverter](https://geoconverter.infs.ch/). Choose the option "Vector File to ...", attach the zip file from step 2 and choose as export format MapInfo File (MIF). Once the conversion succeeded download the results. Geoconverter produces a zip file which contains a MIF and a MID file.    
 
 ![Geoconverter](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/geoconverter.png)
 
