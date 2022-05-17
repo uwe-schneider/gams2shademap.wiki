@@ -88,6 +88,8 @@ If you create a map using the procedure below, a set called <map ID>_sm will be 
  
 ## Format Options 
 
+[Colors](https://htmlpreview.github.io/?https://raw.githubusercontent.com/uwe-schneider/gamstool-screenshots/master/colorchoices.htm) 
+
 (the values of the global variables are case sensitive. "False" may not work, but "false" does.)
 
 `$setglobal sm_LineWidth 0`
