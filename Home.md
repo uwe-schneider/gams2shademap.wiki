@@ -464,6 +464,29 @@ The following steps describe how to create new maps.
 
 ![Geoconverter](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/geoconverter.png)
 
+3) Convert Shape files to MIF/MID format using one of the following methods:
+
+### Option A: Using Geoconverter (currently not working)
+- Go to [Geoconverter](https://geoconverter.infs.ch/)
+- Choose the option "Vector File to ..."
+- Attach the zip file from step 2
+- Select "MapInfo File (MIF)" as the export format
+- Once the conversion succeeds, download the results
+- Geoconverter produces a zip file containing a MIF and a MID file
+
+![Geoconverter](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/geoconverter.png)
+
+### Option B: Using QGIS (Open Source GIS program)
+- Download and install QGIS from the [official website](https://qgis.org/en/site/forusers/download.html)
+- Open QGIS and start a new project
+- Drag and drop your shape file into the QGIS window
+- Go to "Layer" in the top menu, then select "Save As..."
+- In the "Save Vector Layer as..." dialog:
+  - Choose "MapInfo MIF" as the format
+  - Select a destination folder and file name
+  - Click "OK" to export
+- The exported files will include both .mif and .mid files
+
 4) Create a new directory of your choice and open a new GAMS project in it 
 
 5) Rename the MIF file into `<yourmapname>_mif.gis`
